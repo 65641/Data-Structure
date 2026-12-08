@@ -1,0 +1,16 @@
+﻿  Lab 11 Task 2.cpp
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(149,6): error C2182: 'Inorder': this use of 'void' is not valid
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(149,14): error C2065: 'Node': undeclared identifier
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(149,20): error C2065: 'root': undeclared identifier
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(150,1): error C2143: syntax error: missing ';' before '{'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(152,5): error C2059: syntax error: 'if'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(152,20): error C2143: syntax error: missing ';' before '{'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(152,20): error C2447: '{': missing function header (old-style formal list?)
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(160,1): error C2059: syntax error: '}'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(160,1): error C2143: syntax error: missing ';' before '}'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(169,1): error C2143: syntax error: missing ';' before '{'
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(169,1): error C2447: '{': missing function header (old-style formal list?)
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(228,5): error C2064: term does not evaluate to a function taking 1 arguments
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(231,5): error C3861: 'Preorder': identifier not found
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(248,5): error C2064: term does not evaluate to a function taking 1 arguments
+D:\BS Artificial Intelligence\SEMESTER 3\DATA STRUCTURES\Lab Tasks\Lab 11 Task 2\Lab 11 Task 2\Lab 11 Task 2.cpp(251,5): error C3861: 'Preorder': identifier not found
